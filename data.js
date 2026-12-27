@@ -18,6 +18,13 @@ window.LINKS_DATA = {
       "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
       "url": "https://highlander-oferta-delta.vercel.app/",
       "category": "Marketing B2B"
+    },
+    {
+      "title": "Kit Prestador Odonto · 70 Prompts",
+      "description": "70 prompts para quem vende serviços a clínicas odontológicas: prospectar, fechar, entregar e reter — prontos para Gemini, ChatGPT e Claude com regras CFO e LGPD.",
+      "image": "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=800&q=80",
+      "url": "https://odontologiav2-prompts.vercel.app/",
+      "category": "Odontologia"
     }
   ]
 };
